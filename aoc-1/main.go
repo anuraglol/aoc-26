@@ -48,5 +48,6 @@ func main() {
 	for _, k := range sortedKeys[:3] {
 		prod *= seen[k]
 	}
-	fmt.Printf("%d", prod)
+
+	fmt.Printf("%d\n", prod)
 }
